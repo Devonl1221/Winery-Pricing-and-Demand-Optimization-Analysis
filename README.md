@@ -1,0 +1,3 @@
+- The presentation pdf is the primary document for viewing the project. 
+- I have included the pdf of the Jupyter Notebook for the code and outputs (many not seen in the presentation) as well as the entire code for the Python file.
+- The main dataset with all data sections is included, while the Sales and Inventory datasets are the only two sections used in the analysis.
